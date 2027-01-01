@@ -21,12 +21,12 @@ claude = "latest"
 openbao = { version = "latest", exe = "bao" }
 fnox = "latest"
 age = "latest"
-nub = { version = "latest", allow_builds = ["@nubjs/nub"] }
+nub = "latest"
 aube = "latest"
 pulumi = "latest"
 "pipx:semble" = "latest"
 k9s = "latest"
-azure-cli = { version = "latest", uvx_args = "--prerelease=allow" }
+azure-cli = "latest"
 "github:vietz-dev/azie" = "0.0.1-pre.5028eeb"
 "github:brocode/fblog" = "latest"
 1password = "latest"
